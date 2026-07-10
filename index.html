@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neema Lodge — Guest House in Boksburg</title>
+    <meta
+      name="description"
+      content="Neema Lodge is a welcoming guest house at 2 Athlone Street, Comet, Boksburg. Rest, stay, and feel at home."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top">Neema Lodge</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#about">Visit us</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Welcome">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=80"
+            alt=""
+            class="hero-image"
+          />
+          <div class="hero-veil"></div>
+        </div>
+        <div class="hero-content">
+          <p class="brand">Neema Lodge</p>
+          <h1>A quiet place to rest in Boksburg.</h1>
+          <p class="lede">
+            Warm rooms, thoughtful hospitality, and an easy stay at the heart of Comet.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#gallery">View the lodge</a>
+            <a class="btn btn-ghost" href="#about">About us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <div class="section-intro">
+          <p class="eyebrow">Image library</p>
+          <h2>Spaces made for soft mornings and slow evenings.</h2>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-index="0">
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80"
+              alt="Sunlit guest bedroom with crisp white linen"
+              loading="lazy"
+            />
+            <span>Bedroom</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="1">
+            <img
+              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80"
+              alt="Comfortable lounge seating near a bright window"
+              loading="lazy"
+            />
+            <span>Lounge</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="2">
+            <img
+              src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1200&q=80"
+              alt="Garden pathway lined with greenery"
+              loading="lazy"
+            />
+            <span>Garden</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="3">
+            <img
+              src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80"
+              alt="Freshly prepared breakfast table setting"
+              loading="lazy"
+            />
+            <span>Breakfast</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="4">
+            <img
+              src="https://images.unsplash.com/photo-1505693416388-ac8ce39e4c4c?auto=format&fit=crop&w=1200&q=80"
+              alt="Calm bathroom with natural light"
+              loading="lazy"
+            />
+            <span>Bathroom</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="5">
+            <img
+              src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80"
+              alt="Evening exterior view of a welcoming lodge"
+              loading="lazy"
+            />
+            <span>Exterior</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="eyebrow">About us</p>
+            <h2>Hospitality with grace, right here in Comet.</h2>
+            <p>
+              Neema Lodge is a small guest house created for travellers who want comfort without
+              fuss. Whether you are visiting family, working nearby, or passing through Boksburg,
+              you will find a calm room, a warm welcome, and a place that feels looked after.
+            </p>
+            <p>
+              We keep things simple and personal — clean spaces, quiet mornings, and hosts who
+              care that your stay feels easy from the moment you arrive.
+            </p>
+          </div>
+          <aside class="about-aside">
+            <p class="aside-label">Find us</p>
+            <address>
+              2 Athlone Street<br />
+              Comet<br />
+              Boksburg
+            </address>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/search/?api=1&query=2+Athlone+Street,+Comet,+Boksburg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open in Maps
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-brand">Neema Lodge</p>
+      <p>2 Athlone Street, Comet, Boksburg</p>
+      <p class="footer-note">A restful guest house stay.</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close gallery">&times;</button>
+      <button class="lightbox-nav prev" type="button" aria-label="Previous image">&#8592;</button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="lightbox-nav next" type="button" aria-label="Next image">&#8594;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
