@@ -19,4 +19,4 @@ python3 -m http.server 5173
 
 Then visit [http://localhost:5173](http://localhost:5173).
 
-Lodge photos live in `public/gallery/` (`image1.jpg`–`image6.jpg`).
+Lodge photos live in `gallery/` (`image1.jpg`–`image6.jpg`).
