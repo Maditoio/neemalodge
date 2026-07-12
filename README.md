@@ -19,4 +19,4 @@ python3 -m http.server 5173
 
 Then visit [http://localhost:5173](http://localhost:5173).
 
-Gallery images currently use Unsplash placeholders. Replace the image URLs in `index.html` with your own photos when ready.
+Lodge photos live in `public/gallery/` (`image1.jpg`–`image6.jpg`).

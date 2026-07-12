@@ -50,11 +50,17 @@ const revealObserver = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.18, rootMargin: "0px 0px -8% 0px" }
+  { threshold: 0.08, rootMargin: "0px 0px -4% 0px" }
 );
 
-document.querySelectorAll(".section-intro, .about-layout, .gallery-item").forEach((el) => {
-  revealObserver.observe(el);
+document.querySelectorAll(".section-intro, .about-layout, .amenities-list, .gallery-item").forEach((el) => {
+  const rect = el.getBoundingClientRect();
+  const alreadyVisible = rect.top < window.innerHeight * 0.92 && rect.bottom > 0;
+  if (alreadyVisible) {
+    el.classList.add("is-visible");
+  } else {
+    revealObserver.observe(el);
+  }
 });
 
 function openLightbox(index) {

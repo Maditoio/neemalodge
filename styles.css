@@ -250,6 +250,7 @@ button {
 }
 
 .gallery,
+.amenities,
 .about {
   padding: clamp(4.5rem, 10vh, 7rem) clamp(1.25rem, 4vw, 3rem);
 }
@@ -263,7 +264,8 @@ button {
 }
 
 .section-intro.is-visible,
-.about-layout.is-visible {
+.about-layout.is-visible,
+.amenities-list.is-visible {
   opacity: 1;
   transform: none;
 }
@@ -278,6 +280,7 @@ button {
 }
 
 .gallery h2,
+.amenities h2,
 .about h2 {
   margin: 0;
   font-family: var(--font-display);
@@ -376,6 +379,74 @@ button {
   transform: none;
 }
 
+.amenities {
+  background: linear-gradient(180deg, transparent 0%, rgba(213, 226, 217, 0.35) 100%);
+}
+
+.amenities-inner {
+  width: min(68rem, 100%);
+  margin-inline: auto;
+}
+
+.amenities .section-intro {
+  max-width: 40rem;
+}
+
+.amenities-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4vw, 3rem);
+  width: 100%;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+
+.amenity {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding-top: 1.35rem;
+  border-top: 2px solid var(--leaf);
+  min-width: 0;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 2.25rem;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  color: var(--leaf);
+}
+
+.amenity h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.amenity p {
+  margin: 0;
+  color: rgba(20, 38, 31, 0.8);
+  font-size: 0.98rem;
+  max-width: 28ch;
+}
+
 .about {
   background:
     linear-gradient(135deg, rgba(47, 93, 71, 0.08), transparent 40%),
@@ -387,7 +458,8 @@ button {
   grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 0.7fr);
   gap: clamp(2rem, 6vw, 5rem);
   align-items: start;
-  max-width: 68rem;
+  width: min(68rem, 100%);
+  margin-inline: auto;
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
@@ -423,9 +495,33 @@ button {
   letter-spacing: -0.02em;
 }
 
+.contact-phone {
+  margin: 1rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.contact-phone a {
+  color: var(--ink);
+  transition: color 0.25s ease;
+}
+
+.contact-phone a:hover {
+  color: var(--clay-deep);
+}
+
+.aside-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
 .map-link {
   display: inline-block;
-  margin-top: 1.25rem;
   font-weight: 700;
   color: var(--clay-deep);
   border-bottom: 1px solid currentColor;
@@ -454,6 +550,16 @@ button {
 
 .site-footer p {
   margin: 0.25rem 0;
+}
+
+.footer-link {
+  color: var(--white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  transition: opacity 0.25s ease;
+}
+
+.footer-link:hover {
+  opacity: 0.75;
 }
 
 .footer-note {
@@ -559,6 +665,11 @@ button {
     min-height: 15rem;
   }
 
+  .amenities-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
   .about-layout {
     grid-template-columns: 1fr;
   }
@@ -639,6 +750,7 @@ button {
   .gallery-item,
   .section-intro,
   .about-layout,
+  .amenities-list,
   .lightbox-figure img {
     animation: none !important;
     transition: none !important;
