@@ -495,7 +495,8 @@ button {
   letter-spacing: -0.02em;
 }
 
-.contact-phone {
+.contact-phone,
+.contact-email {
   margin: 1rem 0 0;
   font-family: var(--font-display);
   font-size: 1.35rem;
@@ -503,12 +504,20 @@ button {
   letter-spacing: -0.02em;
 }
 
-.contact-phone a {
+.contact-email {
+  margin-top: 0.45rem;
+  font-size: 1.15rem;
+  word-break: break-word;
+}
+
+.contact-phone a,
+.contact-email a {
   color: var(--ink);
   transition: color 0.25s ease;
 }
 
-.contact-phone a:hover {
+.contact-phone a:hover,
+.contact-email a:hover {
   color: var(--clay-deep);
 }
 
